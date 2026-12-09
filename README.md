@@ -45,4 +45,5 @@ I work on **wireless communications for 5G/6G** (NOMA, RIS, mmWave), **signal pr
 - IBM — Foundation of Quantum Technologies (2026)
 
 ### 📫 Contact
-📧 dhruv.lazar2023@vitstudent.ac.in
+📧 dhruvrapheal@gmail.com
+9820675348
